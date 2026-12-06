@@ -1,3 +1,5 @@
+## @file
+# @version ЛР 4
 """Консольное меню."""
 from __future__ import annotations
 
@@ -33,6 +35,7 @@ MENU = """
 """
 
 
+## @brief Обрабатывает команды консольного интерфейса.
 class Menu:
     def __init__(self, orchestrator: Orchestrator, input_fn: Callable[[str], str] = input,
                  output_fn: Callable[[str], None] = print, data_path: Path = DEFAULT_DATA) -> None:
@@ -47,6 +50,7 @@ class Menu:
             "13": self._save, "14": self._load, "15": self._quick_run,
         }
 
+    ## @brief Обрабатывает команды до завершения ввода.
     def loop(self) -> None:
         try:
             self._run()

@@ -1,0 +1,758 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ProgInj: Класс agent_control.cli.Menu</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">ProgInj<span id="projectnumber">&#160;ЛР 4</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classagent__control_1_1cli_1_1_menu.html','','classagent__control_1_1cli_1_1_menu-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс agent_control.cli.Menu</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Обрабатывает команды консольного интерфейса.  
+ <a href="#details">Подробнее...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a0e30dc2f24740bd8d3227b29409e0454" id="r_a0e30dc2f24740bd8d3227b29409e0454"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e30dc2f24740bd8d3227b29409e0454">__init__</a> (self, <a class="el" href="classagent__control_1_1orchestrator_1_1_orchestrator.html">Orchestrator</a> <a class="el" href="namespaceagent__control_1_1orchestrator.html">orchestrator</a>, Callable[[str], str] input_fn=input, Callable[[str], None] output_fn=print, Path data_path=<a class="el" href="namespaceagent__control_1_1cli.html#acee15eec55da88ceb4e163dc667c2c02">DEFAULT_DATA</a>)</td></tr>
+<tr class="memitem:a538a8bda75f141e6b2544aebd7adf84a" id="r_a538a8bda75f141e6b2544aebd7adf84a"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a538a8bda75f141e6b2544aebd7adf84a">loop</a> (self)</td></tr>
+<tr class="memdesc:a538a8bda75f141e6b2544aebd7adf84a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обрабатывает команды до завершения ввода.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Защищенные члены</h2></td></tr>
+<tr class="memitem:a1edae116835be058614c05063cef5e34" id="r_a1edae116835be058614c05063cef5e34"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1edae116835be058614c05063cef5e34">_run</a> (self)</td></tr>
+<tr class="memitem:a501531c06d30068d1a61860a60cbf2f0" id="r_a501531c06d30068d1a61860a60cbf2f0"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a501531c06d30068d1a61860a60cbf2f0">_ask</a> (self, str label)</td></tr>
+<tr class="memitem:ac9b38c372ee56934303002299be8f361" id="r_ac9b38c372ee56934303002299be8f361"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac9b38c372ee56934303002299be8f361">_add_agent</a> (self)</td></tr>
+<tr class="memitem:a34979459d3835a914ce6082b14e0d4f1" id="r_a34979459d3835a914ce6082b14e0d4f1"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34979459d3835a914ce6082b14e0d4f1">_add_task</a> (self)</td></tr>
+<tr class="memitem:a612f8b5c214d82d38714bf5b1d3a7565" id="r_a612f8b5c214d82d38714bf5b1d3a7565"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a612f8b5c214d82d38714bf5b1d3a7565">_assign</a> (self)</td></tr>
+<tr class="memitem:a950f86c81cab036b873712fec2a193d7" id="r_a950f86c81cab036b873712fec2a193d7"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a950f86c81cab036b873712fec2a193d7">_dispatch</a> (self)</td></tr>
+<tr class="memitem:aedced2a26de813257732a13dbb072edb" id="r_aedced2a26de813257732a13dbb072edb"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aedced2a26de813257732a13dbb072edb">_execute</a> (self)</td></tr>
+<tr class="memitem:a8450185ebe847fbda97e2f57f29a428b" id="r_a8450185ebe847fbda97e2f57f29a428b"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8450185ebe847fbda97e2f57f29a428b">_unassign</a> (self)</td></tr>
+<tr class="memitem:a09ea02c6a53e20db368ff284c4f62968" id="r_a09ea02c6a53e20db368ff284c4f62968"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a09ea02c6a53e20db368ff284c4f62968">_search</a> (self)</td></tr>
+<tr class="memitem:a67c8ae9b03385497b02a50c68f9b85ba" id="r_a67c8ae9b03385497b02a50c68f9b85ba"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67c8ae9b03385497b02a50c68f9b85ba">_list_agents</a> (self)</td></tr>
+<tr class="memitem:a7c1e9be2957c14328757c052d3f51f76" id="r_a7c1e9be2957c14328757c052d3f51f76"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c1e9be2957c14328757c052d3f51f76">_list_tasks</a> (self)</td></tr>
+<tr class="memitem:a006d5a8f3b34e641a95c17cd00dd5c8b" id="r_a006d5a8f3b34e641a95c17cd00dd5c8b"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a006d5a8f3b34e641a95c17cd00dd5c8b">_audit</a> (self)</td></tr>
+<tr class="memitem:ab2b54986f23c589009a741d613b4512f" id="r_ab2b54986f23c589009a741d613b4512f"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab2b54986f23c589009a741d613b4512f">_report</a> (self)</td></tr>
+<tr class="memitem:ae6448f73d4edb377c935fe52a4fa39be" id="r_ae6448f73d4edb377c935fe52a4fa39be"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6448f73d4edb377c935fe52a4fa39be">_policy</a> (self)</td></tr>
+<tr class="memitem:ae71b013527fa71b5ad77aa9a123b59b4" id="r_ae71b013527fa71b5ad77aa9a123b59b4"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae71b013527fa71b5ad77aa9a123b59b4">_quick_run</a> (self)</td></tr>
+<tr class="memitem:a23cb7223fb70c3e2762cb6d9cc24b31f" id="r_a23cb7223fb70c3e2762cb6d9cc24b31f"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a23cb7223fb70c3e2762cb6d9cc24b31f">_save</a> (self)</td></tr>
+<tr class="memitem:a5dfbe3cd2c3b7d62541752e1a0ba7462" id="r_a5dfbe3cd2c3b7d62541752e1a0ba7462"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5dfbe3cd2c3b7d62541752e1a0ba7462">_load</a> (self)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Защищенные данные</h2></td></tr>
+<tr class="memitem:a9b98d24f8101d2ef94832b7c588d9325" id="r_a9b98d24f8101d2ef94832b7c588d9325"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b98d24f8101d2ef94832b7c588d9325">_orc</a> = <a class="el" href="namespaceagent__control_1_1orchestrator.html">orchestrator</a></td></tr>
+<tr class="memitem:ab4c623405b78538c538670bf1a386cba" id="r_ab4c623405b78538c538670bf1a386cba"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab4c623405b78538c538670bf1a386cba">_in</a> = input_fn</td></tr>
+<tr class="memitem:a3ac4cc1ee7410e9151f4c1cfb142678b" id="r_a3ac4cc1ee7410e9151f4c1cfb142678b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3ac4cc1ee7410e9151f4c1cfb142678b">_out</a> = output_fn</td></tr>
+<tr class="memitem:a71595f47f5d6416b8af9af35f3aae42a" id="r_a71595f47f5d6416b8af9af35f3aae42a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71595f47f5d6416b8af9af35f3aae42a">_path</a> = data_path</td></tr>
+<tr class="memitem:a8c2848094e31e61be36ee2889134e49a" id="r_a8c2848094e31e61be36ee2889134e49a"><td class="memItemLeft" align="right" valign="top">dict&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8c2848094e31e61be36ee2889134e49a">_actions</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Обрабатывает команды консольного интерфейса. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a0e30dc2f24740bd8d3227b29409e0454" name="a0e30dc2f24740bd8d3227b29409e0454"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e30dc2f24740bd8d3227b29409e0454">&#9670;&#160;</a></span>__init__()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu.__init__ </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classagent__control_1_1orchestrator_1_1_orchestrator.html">Orchestrator</a></td>          <td class="paramname"><span class="paramname"><em>orchestrator</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Callable[[str], str] </td>          <td class="paramname"><span class="paramname"><em>input_fn</em></span><span class="paramdefsep"> = </span><span class="paramdefval">input</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Callable[[str], None] </td>          <td class="paramname"><span class="paramname"><em>output_fn</em></span><span class="paramdefsep"> = </span><span class="paramdefval">print</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Path </td>          <td class="paramname"><span class="paramname"><em>data_path</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="namespaceagent__control_1_1cli.html#acee15eec55da88ceb4e163dc667c2c02">DEFAULT_DATA</a></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="ac9b38c372ee56934303002299be8f361" name="ac9b38c372ee56934303002299be8f361"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9b38c372ee56934303002299be8f361">&#9670;&#160;</a></span>_add_agent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._add_agent </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a34979459d3835a914ce6082b14e0d4f1" name="a34979459d3835a914ce6082b14e0d4f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34979459d3835a914ce6082b14e0d4f1">&#9670;&#160;</a></span>_add_task()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._add_task </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a501531c06d30068d1a61860a60cbf2f0" name="a501531c06d30068d1a61860a60cbf2f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a501531c06d30068d1a61860a60cbf2f0">&#9670;&#160;</a></span>_ask()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> str agent_control.cli.Menu._ask </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>label</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a612f8b5c214d82d38714bf5b1d3a7565" name="a612f8b5c214d82d38714bf5b1d3a7565"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a612f8b5c214d82d38714bf5b1d3a7565">&#9670;&#160;</a></span>_assign()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._assign </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a006d5a8f3b34e641a95c17cd00dd5c8b" name="a006d5a8f3b34e641a95c17cd00dd5c8b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a006d5a8f3b34e641a95c17cd00dd5c8b">&#9670;&#160;</a></span>_audit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._audit </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a950f86c81cab036b873712fec2a193d7" name="a950f86c81cab036b873712fec2a193d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a950f86c81cab036b873712fec2a193d7">&#9670;&#160;</a></span>_dispatch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._dispatch </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aedced2a26de813257732a13dbb072edb" name="aedced2a26de813257732a13dbb072edb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aedced2a26de813257732a13dbb072edb">&#9670;&#160;</a></span>_execute()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._execute </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a67c8ae9b03385497b02a50c68f9b85ba" name="a67c8ae9b03385497b02a50c68f9b85ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67c8ae9b03385497b02a50c68f9b85ba">&#9670;&#160;</a></span>_list_agents()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._list_agents </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7c1e9be2957c14328757c052d3f51f76" name="a7c1e9be2957c14328757c052d3f51f76"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c1e9be2957c14328757c052d3f51f76">&#9670;&#160;</a></span>_list_tasks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._list_tasks </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5dfbe3cd2c3b7d62541752e1a0ba7462" name="a5dfbe3cd2c3b7d62541752e1a0ba7462"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5dfbe3cd2c3b7d62541752e1a0ba7462">&#9670;&#160;</a></span>_load()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._load </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae6448f73d4edb377c935fe52a4fa39be" name="ae6448f73d4edb377c935fe52a4fa39be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6448f73d4edb377c935fe52a4fa39be">&#9670;&#160;</a></span>_policy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._policy </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae71b013527fa71b5ad77aa9a123b59b4" name="ae71b013527fa71b5ad77aa9a123b59b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae71b013527fa71b5ad77aa9a123b59b4">&#9670;&#160;</a></span>_quick_run()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._quick_run </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab2b54986f23c589009a741d613b4512f" name="ab2b54986f23c589009a741d613b4512f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2b54986f23c589009a741d613b4512f">&#9670;&#160;</a></span>_report()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._report </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1edae116835be058614c05063cef5e34" name="a1edae116835be058614c05063cef5e34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1edae116835be058614c05063cef5e34">&#9670;&#160;</a></span>_run()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._run </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a23cb7223fb70c3e2762cb6d9cc24b31f" name="a23cb7223fb70c3e2762cb6d9cc24b31f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23cb7223fb70c3e2762cb6d9cc24b31f">&#9670;&#160;</a></span>_save()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._save </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a09ea02c6a53e20db368ff284c4f62968" name="a09ea02c6a53e20db368ff284c4f62968"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09ea02c6a53e20db368ff284c4f62968">&#9670;&#160;</a></span>_search()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._search </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8450185ebe847fbda97e2f57f29a428b" name="a8450185ebe847fbda97e2f57f29a428b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8450185ebe847fbda97e2f57f29a428b">&#9670;&#160;</a></span>_unassign()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu._unassign </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a538a8bda75f141e6b2544aebd7adf84a" name="a538a8bda75f141e6b2544aebd7adf84a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a538a8bda75f141e6b2544aebd7adf84a">&#9670;&#160;</a></span>loop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.cli.Menu.loop </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Обрабатывает команды до завершения ввода. </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a8c2848094e31e61be36ee2889134e49a" name="a8c2848094e31e61be36ee2889134e49a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c2848094e31e61be36ee2889134e49a">&#9670;&#160;</a></span>_actions</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">dict agent_control.cli.Menu._actions</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Инициализатор</b><div class="fragment"><div class="line">=  {</div>
+<div class="line">            <span class="stringliteral">&quot;1&quot;</span>: self._add_agent, <span class="stringliteral">&quot;2&quot;</span>: self._add_task, <span class="stringliteral">&quot;3&quot;</span>: self._assign, <span class="stringliteral">&quot;4&quot;</span>: self._dispatch,</div>
+<div class="line">            <span class="stringliteral">&quot;5&quot;</span>: self._execute, <span class="stringliteral">&quot;6&quot;</span>: self._unassign, <span class="stringliteral">&quot;7&quot;</span>: self._search, <span class="stringliteral">&quot;8&quot;</span>: self._list_agents,</div>
+<div class="line">            <span class="stringliteral">&quot;9&quot;</span>: self._list_tasks, <span class="stringliteral">&quot;10&quot;</span>: self._audit, <span class="stringliteral">&quot;11&quot;</span>: self._report, <span class="stringliteral">&quot;12&quot;</span>: self._policy,</div>
+<div class="line">            <span class="stringliteral">&quot;13&quot;</span>: self._save, <span class="stringliteral">&quot;14&quot;</span>: self._load, <span class="stringliteral">&quot;15&quot;</span>: self._quick_run,</div>
+<div class="line">        }</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="ab4c623405b78538c538670bf1a386cba" name="ab4c623405b78538c538670bf1a386cba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab4c623405b78538c538670bf1a386cba">&#9670;&#160;</a></span>_in</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">agent_control.cli.Menu._in = input_fn</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9b98d24f8101d2ef94832b7c588d9325" name="a9b98d24f8101d2ef94832b7c588d9325"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b98d24f8101d2ef94832b7c588d9325">&#9670;&#160;</a></span>_orc</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">agent_control.cli.Menu._orc = <a class="el" href="namespaceagent__control_1_1orchestrator.html">orchestrator</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3ac4cc1ee7410e9151f4c1cfb142678b" name="a3ac4cc1ee7410e9151f4c1cfb142678b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ac4cc1ee7410e9151f4c1cfb142678b">&#9670;&#160;</a></span>_out</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">agent_control.cli.Menu._out = output_fn</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a71595f47f5d6416b8af9af35f3aae42a" name="a71595f47f5d6416b8af9af35f3aae42a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71595f47f5d6416b8af9af35f3aae42a">&#9670;&#160;</a></span>_path</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">agent_control.cli.Menu._path = data_path</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов класса находятся в файле:<ul>
+<li>code/agent_control/<a class="el" href="cli_8py.html">cli.py</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespaceagent__control.html">agent_control</a></li><li class="navelem"><a href="namespaceagent__control_1_1cli.html">cli</a></li><li class="navelem"><a href="classagent__control_1_1cli_1_1_menu.html">Menu</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>
