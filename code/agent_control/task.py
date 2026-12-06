@@ -17,7 +17,7 @@ class TaskStatus(str, Enum):
 
 class Task:
     def __init__(self, task_id: str, description: str, capability: str = "") -> None:
-        if not task_id or not description:
+        if not task_id.strip() or not description.strip():
             raise ValueError("task_id и description обязательны")
         self._task_id = task_id
         self._description = description
