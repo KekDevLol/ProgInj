@@ -1,3 +1,5 @@
+## @file
+# @version ЛР 4
 from .agents import Agent, AgentFactory, ApiModelAgent, DummyAgent, LocalModelAgent
 from .exceptions import *  # noqa: F401,F403
 from .facade import ControlFacade

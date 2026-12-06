@@ -1,0 +1,564 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ProgInj: Класс agent_control.task.Task</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">ProgInj<span id="projectnumber">&#160;ЛР 4</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classagent__control_1_1task_1_1_task.html','','classagent__control_1_1task_1_1_task-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс agent_control.task.Task</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Хранит описание, назначение и результат задачи.  
+ <a href="#details">Подробнее...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a42b50c8fba2542da3e0aefc57400bcd6" id="r_a42b50c8fba2542da3e0aefc57400bcd6"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a42b50c8fba2542da3e0aefc57400bcd6">__init__</a> (self, str <a class="el" href="#a1ddce8b9de7adc30882397ab6a732793">task_id</a>, str <a class="el" href="#a759b3ca0d73f06113be650b9098828ba">description</a>, str <a class="el" href="#af5e277e36f5d436ceae46c6bffa76d28">capability</a>=&quot;&quot;)</td></tr>
+<tr class="memitem:a1ddce8b9de7adc30882397ab6a732793" id="r_a1ddce8b9de7adc30882397ab6a732793"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ddce8b9de7adc30882397ab6a732793">task_id</a> (self)</td></tr>
+<tr class="memdesc:a1ddce8b9de7adc30882397ab6a732793"><td class="mdescLeft">&#160;</td><td class="mdescRight">Идентификатор задачи.  <br /></td></tr>
+<tr class="memitem:a759b3ca0d73f06113be650b9098828ba" id="r_a759b3ca0d73f06113be650b9098828ba"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a759b3ca0d73f06113be650b9098828ba">description</a> (self)</td></tr>
+<tr class="memdesc:a759b3ca0d73f06113be650b9098828ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Исходный текст задачи.  <br /></td></tr>
+<tr class="memitem:af5e277e36f5d436ceae46c6bffa76d28" id="r_af5e277e36f5d436ceae46c6bffa76d28"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af5e277e36f5d436ceae46c6bffa76d28">capability</a> (self)</td></tr>
+<tr class="memdesc:af5e277e36f5d436ceae46c6bffa76d28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Навык, необходимый для выполнения.  <br /></td></tr>
+<tr class="memitem:a4665b50a5f3c9b733e20223d06678c28" id="r_a4665b50a5f3c9b733e20223d06678c28"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classagent__control_1_1task_1_1_task_status.html">TaskStatus</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4665b50a5f3c9b733e20223d06678c28">status</a> (self)</td></tr>
+<tr class="memdesc:a4665b50a5f3c9b733e20223d06678c28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Текущее состояние задачи.  <br /></td></tr>
+<tr class="memitem:a08a8bdb6200bcfd3d68f8227de9b0344" id="r_a08a8bdb6200bcfd3d68f8227de9b0344"><td class="memItemLeft" align="right" valign="top">Optional[str]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a08a8bdb6200bcfd3d68f8227de9b0344">agent_id</a> (self)</td></tr>
+<tr class="memdesc:a08a8bdb6200bcfd3d68f8227de9b0344"><td class="mdescLeft">&#160;</td><td class="mdescRight">Идентификатор записи.  <br /></td></tr>
+<tr class="memitem:a36061217ca5a4dee3aa267f9ddef16e2" id="r_a36061217ca5a4dee3aa267f9ddef16e2"><td class="memItemLeft" align="right" valign="top">Optional[str]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a36061217ca5a4dee3aa267f9ddef16e2">result</a> (self)</td></tr>
+<tr class="memdesc:a36061217ca5a4dee3aa267f9ddef16e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ответ исполнителя после выполнения.  <br /></td></tr>
+<tr class="memitem:a3a4ff705827b873eb383d061f11544a5" id="r_a3a4ff705827b873eb383d061f11544a5"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a4ff705827b873eb383d061f11544a5">assign</a> (self, str <a class="el" href="#a08a8bdb6200bcfd3d68f8227de9b0344">agent_id</a>)</td></tr>
+<tr class="memdesc:a3a4ff705827b873eb383d061f11544a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Назначает исполнителя с проверкой состояния и совместимости.  <br /></td></tr>
+<tr class="memitem:ab93f8062da611e119c95a76c8e22edd7" id="r_ab93f8062da611e119c95a76c8e22edd7"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab93f8062da611e119c95a76c8e22edd7">unassign</a> (self)</td></tr>
+<tr class="memdesc:ab93f8062da611e119c95a76c8e22edd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает задачу в очередь и освобождает занятый слот.  <br /></td></tr>
+<tr class="memitem:a9eb12107f8dd28efeed7772be42f1af8" id="r_a9eb12107f8dd28efeed7772be42f1af8"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9eb12107f8dd28efeed7772be42f1af8">complete</a> (self, str <a class="el" href="#a36061217ca5a4dee3aa267f9ddef16e2">result</a>)</td></tr>
+<tr class="memdesc:a9eb12107f8dd28efeed7772be42f1af8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Записывает результат назначенной задачи.  <br /></td></tr>
+<tr class="memitem:a943259a1e25c9529ecadc4d3007bcd19" id="r_a943259a1e25c9529ecadc4d3007bcd19"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a943259a1e25c9529ecadc4d3007bcd19">display</a> (self)</td></tr>
+<tr class="memdesc:a943259a1e25c9529ecadc4d3007bcd19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает строку для консольного вывода.  <br /></td></tr>
+<tr class="memitem:a7cb5c9a8a4cd7170cc95e86ab8fdffc4" id="r_a7cb5c9a8a4cd7170cc95e86ab8fdffc4"><td class="memItemLeft" align="right" valign="top">Dict[str, Any]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7cb5c9a8a4cd7170cc95e86ab8fdffc4">to_dict</a> (self)</td></tr>
+<tr class="memdesc:a7cb5c9a8a4cd7170cc95e86ab8fdffc4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает данные для записи в JSON.  <br /></td></tr>
+<tr class="memitem:a8714966106e7e1ad786bbe4fb1e7903d" id="r_a8714966106e7e1ad786bbe4fb1e7903d"><td class="memItemLeft" align="right" valign="top">&quot;Task&quot;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8714966106e7e1ad786bbe4fb1e7903d">from_dict</a> (cls, Dict[str, Any] d)</td></tr>
+<tr class="memdesc:a8714966106e7e1ad786bbe4fb1e7903d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Восстанавливает объект из сохранённых данных.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Защищенные данные</h2></td></tr>
+<tr class="memitem:a4b0870ba064c4cdfa59034c06326b36f" id="r_a4b0870ba064c4cdfa59034c06326b36f"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b0870ba064c4cdfa59034c06326b36f">_task_id</a> = <a class="el" href="#a1ddce8b9de7adc30882397ab6a732793">task_id</a></td></tr>
+<tr class="memitem:a91f8d050f02e0178134148cff198084d" id="r_a91f8d050f02e0178134148cff198084d"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91f8d050f02e0178134148cff198084d">_description</a> = <a class="el" href="#a759b3ca0d73f06113be650b9098828ba">description</a></td></tr>
+<tr class="memitem:a9d6531a39ce3b712f03c9d1c923deb87" id="r_a9d6531a39ce3b712f03c9d1c923deb87"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9d6531a39ce3b712f03c9d1c923deb87">_capability</a> = capability.strip().lower()</td></tr>
+<tr class="memitem:a154165036d632da8f94c799c5263a15e" id="r_a154165036d632da8f94c799c5263a15e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a154165036d632da8f94c799c5263a15e">_status</a> = <a class="el" href="classagent__control_1_1task_1_1_task_status.html#a70916e6223065adc264ab58ee024cd08">TaskStatus.PENDING</a></td></tr>
+<tr class="memitem:a1bdda0f87a83ccb058744416e04ac7fb" id="r_a1bdda0f87a83ccb058744416e04ac7fb"><td class="memItemLeft" align="right" valign="top">Optional[str]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1bdda0f87a83ccb058744416e04ac7fb">_agent_id</a> = None</td></tr>
+<tr class="memitem:a7ed35eaf3c47a25d088b8e2cb98d8db7" id="r_a7ed35eaf3c47a25d088b8e2cb98d8db7"><td class="memItemLeft" align="right" valign="top">Optional[str]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ed35eaf3c47a25d088b8e2cb98d8db7">_result</a> = None</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Хранит описание, назначение и результат задачи. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a42b50c8fba2542da3e0aefc57400bcd6" name="a42b50c8fba2542da3e0aefc57400bcd6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a42b50c8fba2542da3e0aefc57400bcd6">&#9670;&#160;</a></span>__init__()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.task.Task.__init__ </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>task_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>description</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str </td>          <td class="paramname"><span class="paramname"><em>capability</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;&quot;</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a08a8bdb6200bcfd3d68f8227de9b0344" name="a08a8bdb6200bcfd3d68f8227de9b0344"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08a8bdb6200bcfd3d68f8227de9b0344">&#9670;&#160;</a></span>agent_id()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> Optional[str] agent_control.task.Task.agent_id </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Идентификатор записи. </p>
+
+</div>
+</div>
+<a id="a3a4ff705827b873eb383d061f11544a5" name="a3a4ff705827b873eb383d061f11544a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a4ff705827b873eb383d061f11544a5">&#9670;&#160;</a></span>assign()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.task.Task.assign </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>agent_id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Назначает исполнителя с проверкой состояния и совместимости. </p>
+
+</div>
+</div>
+<a id="af5e277e36f5d436ceae46c6bffa76d28" name="af5e277e36f5d436ceae46c6bffa76d28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5e277e36f5d436ceae46c6bffa76d28">&#9670;&#160;</a></span>capability()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> str agent_control.task.Task.capability </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Навык, необходимый для выполнения. </p>
+
+</div>
+</div>
+<a id="a9eb12107f8dd28efeed7772be42f1af8" name="a9eb12107f8dd28efeed7772be42f1af8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9eb12107f8dd28efeed7772be42f1af8">&#9670;&#160;</a></span>complete()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.task.Task.complete </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>result</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Записывает результат назначенной задачи. </p>
+
+</div>
+</div>
+<a id="a759b3ca0d73f06113be650b9098828ba" name="a759b3ca0d73f06113be650b9098828ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a759b3ca0d73f06113be650b9098828ba">&#9670;&#160;</a></span>description()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> str agent_control.task.Task.description </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Исходный текст задачи. </p>
+
+</div>
+</div>
+<a id="a943259a1e25c9529ecadc4d3007bcd19" name="a943259a1e25c9529ecadc4d3007bcd19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a943259a1e25c9529ecadc4d3007bcd19">&#9670;&#160;</a></span>display()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> str agent_control.task.Task.display </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает строку для консольного вывода. </p>
+
+</div>
+</div>
+<a id="a8714966106e7e1ad786bbe4fb1e7903d" name="a8714966106e7e1ad786bbe4fb1e7903d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8714966106e7e1ad786bbe4fb1e7903d">&#9670;&#160;</a></span>from_dict()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> &quot;Task&quot; agent_control.task.Task.from_dict </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>cls</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Dict[str, Any]</td>          <td class="paramname"><span class="paramname"><em>d</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Восстанавливает объект из сохранённых данных. </p>
+
+</div>
+</div>
+<a id="a36061217ca5a4dee3aa267f9ddef16e2" name="a36061217ca5a4dee3aa267f9ddef16e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36061217ca5a4dee3aa267f9ddef16e2">&#9670;&#160;</a></span>result()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> Optional[str] agent_control.task.Task.result </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Ответ исполнителя после выполнения. </p>
+
+</div>
+</div>
+<a id="a4665b50a5f3c9b733e20223d06678c28" name="a4665b50a5f3c9b733e20223d06678c28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4665b50a5f3c9b733e20223d06678c28">&#9670;&#160;</a></span>status()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> <a class="el" href="classagent__control_1_1task_1_1_task_status.html">TaskStatus</a> agent_control.task.Task.status </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Текущее состояние задачи. </p>
+
+</div>
+</div>
+<a id="a1ddce8b9de7adc30882397ab6a732793" name="a1ddce8b9de7adc30882397ab6a732793"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ddce8b9de7adc30882397ab6a732793">&#9670;&#160;</a></span>task_id()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> str agent_control.task.Task.task_id </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Идентификатор задачи. </p>
+
+</div>
+</div>
+<a id="a7cb5c9a8a4cd7170cc95e86ab8fdffc4" name="a7cb5c9a8a4cd7170cc95e86ab8fdffc4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7cb5c9a8a4cd7170cc95e86ab8fdffc4">&#9670;&#160;</a></span>to_dict()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> Dict[str, Any] agent_control.task.Task.to_dict </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает данные для записи в JSON. </p>
+
+</div>
+</div>
+<a id="ab93f8062da611e119c95a76c8e22edd7" name="ab93f8062da611e119c95a76c8e22edd7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab93f8062da611e119c95a76c8e22edd7">&#9670;&#160;</a></span>unassign()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None agent_control.task.Task.unassign </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает задачу в очередь и освобождает занятый слот. </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a1bdda0f87a83ccb058744416e04ac7fb" name="a1bdda0f87a83ccb058744416e04ac7fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1bdda0f87a83ccb058744416e04ac7fb">&#9670;&#160;</a></span>_agent_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">agent_control.task.Task._agent_id = None</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9d6531a39ce3b712f03c9d1c923deb87" name="a9d6531a39ce3b712f03c9d1c923deb87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d6531a39ce3b712f03c9d1c923deb87">&#9670;&#160;</a></span>_capability</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">agent_control.task.Task._capability = capability.strip().lower()</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a91f8d050f02e0178134148cff198084d" name="a91f8d050f02e0178134148cff198084d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91f8d050f02e0178134148cff198084d">&#9670;&#160;</a></span>_description</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">agent_control.task.Task._description = <a class="el" href="#a759b3ca0d73f06113be650b9098828ba">description</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7ed35eaf3c47a25d088b8e2cb98d8db7" name="a7ed35eaf3c47a25d088b8e2cb98d8db7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ed35eaf3c47a25d088b8e2cb98d8db7">&#9670;&#160;</a></span>_result</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Optional[str] agent_control.task.Task._result = None</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a154165036d632da8f94c799c5263a15e" name="a154165036d632da8f94c799c5263a15e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a154165036d632da8f94c799c5263a15e">&#9670;&#160;</a></span>_status</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">agent_control.task.Task._status = <a class="el" href="classagent__control_1_1task_1_1_task_status.html#a70916e6223065adc264ab58ee024cd08">TaskStatus.PENDING</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4b0870ba064c4cdfa59034c06326b36f" name="a4b0870ba064c4cdfa59034c06326b36f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b0870ba064c4cdfa59034c06326b36f">&#9670;&#160;</a></span>_task_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">agent_control.task.Task._task_id = <a class="el" href="#a1ddce8b9de7adc30882397ab6a732793">task_id</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов класса находятся в файле:<ul>
+<li>code/agent_control/<a class="el" href="task_8py.html">task.py</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespaceagent__control.html">agent_control</a></li><li class="navelem"><a href="namespaceagent__control_1_1task.html">task</a></li><li class="navelem"><a href="classagent__control_1_1task_1_1_task.html">Task</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>
